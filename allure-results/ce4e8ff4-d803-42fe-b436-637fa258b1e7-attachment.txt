@@ -1,0 +1,10 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '1 out of 9' test cases in the current suite                                        
+                                 Test Method: 'OrangeHRMPages.Login.LoginTest.loginPageDisplaysRequiredElements'                                 
+                                    Test Description: 'Login page shows username, password and Login button'                                    
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[ReportManager] Target URL: "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login" @02-12-2026 13:50:09.0111 PM
+[ReportManager] Initial URL: "about:blank" @02-12-2026 13:50:09.0265 PM
+[ReportManager] Navigate to url "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login". @02-12-2026 13:50:42.0002 PM

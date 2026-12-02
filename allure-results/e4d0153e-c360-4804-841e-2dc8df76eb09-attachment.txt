@@ -1,0 +1,7 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '9 out of 9' test cases in the current suite                                        
+                                       Test Method: 'OrangeHRMPages.Leave.LeaveTest.locateSubmittedLeave'                                       
+                               Test Description: 'The submitted leave can be located afterwards in the Leave List'                               
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
