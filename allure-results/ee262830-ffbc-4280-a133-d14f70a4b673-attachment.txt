@@ -1,0 +1,92 @@
+[INFO ] 2026-12-02 18:25:14.356 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                                    Powered by [1mSHAFT v.7.4.20231015[22m                                                    
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2026-12-02 18:25:16.977 [main] ReportManager - Loaded OpenCV "opencv_java470".
+[INFO ] 2026-12-02 18:25:16.977 [main] ReportManager - Initializing Allure Reporting Environment...
+[INFO ] 2026-12-02 18:25:17.114 [main] ReportManager - Initializing Extent Reporting Environment...
+[INFO ] 2026-12-02 18:25:17.668 [main] ReportManager - Initializing Summary Reporting Environment...
+[INFO ] 2026-12-02 18:25:17.685 [main] ReportManager - TestNG run detected...
+[INFO ] 2026-12-02 18:25:17.909 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                             Starting execution of suite setup configuration method                                             
+                                          'com.shaft.listeners.internal.ConfigurationHelper.suiteSetup'                                          
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2026-12-02 18:25:18.026 [main] ReportManager - Initializing Important Links...
+[INFO ] 2026-12-02 18:25:18.035 [main] ReportManager - Initializing Properties...
+[INFO ] 2026-12-02 18:25:18.161 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                            Starting execution of setup browser configuration method                                            
+                                                  'OrangeHRMPages.Leave.LeaveTest.setupBrowser'                                                  
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2026-12-02 18:25:18.198 [main] ReportManager - Setting "targetOperatingSystem" property with "windows".
+[INFO ] 2026-12-02 18:25:18.209 [main] ReportManager - Capabilities {acceptInsecureCerts: true, browserName: chrome, goog:chromeOptions: {args: [--start-maximized, --remote-allow-origins=*, --enable-automation, --disable-background-timer-..., --disable-backgrounding-occ..., --disable-features=Calculat..., --disable-hang-monitor, --disable-domain-reliability, --disable-renderer-backgrou..., --disable-features=Autofill..., --metrics-recording-only, --no-first-run, --no-default-browser-check, --silent-debugger-extension..., --disable-extensions, --disable-component-extensi..., --disable-dev-shm-usage, --disable-features=MediaRouter, --disable-features=Translate, --disable-ipc-flooding-prot..., --disable-background-networ..., --mute-audio, --disable-breakpad, --ignore-certificate-errors, --disable-device-discovery-..., --force-color-profile=srgb, --hide-scrollbars, --host-resolver-rules, --no-pings, --disable-features=AvoidUnn..., --disable-features=Certific..., --disable-sync, --disable-features=Optimiza..., --disable-features=DialMedi..., --disable-features=GlobalMe..., --disable-features=Improved..., --disable-features=LazyFram..., --disable-field-trial-config, --enable-features=NetworkSe..., --enable-features=NetworkSe..., --enable-use-zoom-for-dsf, --log-net-log, --net-log-capture-mode, --disable-client-side-phish..., --disable-default-apps, --disable-features=Interest..., --disable-features=Password..., --disable-save-password-bubble, --window-size=1920,1080], extensions: [], prefs: {credentials_enable_service: false, profile.password_manager_enabled: false, profile.password_manager_leak_detection: false}}, pageLoadStrategy: none, timeouts: {pageLoad: 60000, script: 30000}, unhandledPromptBehavior: ignore, webSocketUrl: true}
+[INFO ] 2026-12-02 18:25:18.211 [main] ReportManager - Attempting to run locally on: "windows | Chrome".
+[INFO ] 2026-12-02 18:25:18.211 [main] ReportManager - Identifying OS/Driver combination. Please note that if a new browser/driver executable will be downloaded it may take some time depending on your connection...
+[WARN ] 2026-12-02 18:30:19.577 [main] ReportManager - Dec 02, 2026 6:30:19 PM org.openqa.selenium.manager.SeleniumManager lambda$runCommand$1
+[WARN ] 2026-12-02 18:30:19.577 [main] ReportManager - WARNING: There was an error managing chrome (request or response body error: operation timed out); using driver found in the cache
+[INFO ] 2026-12-02 18:30:26.790 [main] ReportManager - Attempting to run locally on: "windows | Chrome".
+[INFO ] 2026-12-02 18:30:26.791 [main] ReportManager - Identifying OS/Driver combination. Please note that if a new browser/driver executable will be downloaded it may take some time depending on your connection...
+[WARN ] 2026-12-02 18:35:27.394 [main] ReportManager - Dec 02, 2026 6:35:27 PM org.openqa.selenium.manager.SeleniumManager lambda$runCommand$1
+[WARN ] 2026-12-02 18:35:27.395 [main] ReportManager - WARNING: There was an error managing chrome (request or response body error: operation timed out); using driver found in the cache
+[INFO ] 2026-12-02 18:35:28.682 [main] ReportManager - Successfully created attachment 'Driver factory helper - Get  stack  trace - Exception Stacktrace'
+[INFO ] 2026-12-02 18:35:28.844 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                      Starting execution of login and create employee configuration method                                      
+                                             'OrangeHRMPages.Leave.LeaveTest.loginAndCreateEmployee'                                             
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2026-12-02 18:35:28.873 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '1 out of 2' test cases in the current suite                                        
+                                        Test Method: 'OrangeHRMPages.Leave.LeaveTest.submitLeaveRequest'                                        
+                         Test Description: 'Submit a leave request for a future weekday and verify the success message'                         
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2026-12-02 18:35:28.901 [main] ReportManager - Successfully created attachment 'SHAFT Engine Logs - Current Method log: submitLeaveRequest'
+[INFO ] 2026-12-02 18:35:28.901 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                             Finished Execution of Test Method: 'OrangeHRMPages.Leave.LeaveTest.submitLeaveRequest'                             
+                         Test Description: 'Submit a leave request for a future weekday and verify the success message'                         
+                                                             Test Status: 'Skipped'                                                             
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2026-12-02 18:35:28.915 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '2 out of 2' test cases in the current suite                                        
+                                       Test Method: 'OrangeHRMPages.Leave.LeaveTest.locateSubmittedLeave'                                       
+                               Test Description: 'The submitted leave can be located afterwards in the Leave List'                               
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2026-12-02 18:35:28.917 [main] ReportManager - Successfully created attachment 'SHAFT Engine Logs - Current Method log: locateSubmittedLeave'
+[INFO ] 2026-12-02 18:35:28.918 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                            Finished Execution of Test Method: 'OrangeHRMPages.Leave.LeaveTest.locateSubmittedLeave'                            
+                               Test Description: 'The submitted leave can be located afterwards in the Leave List'                               
+                                                             Test Status: 'Skipped'                                                             
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2026-12-02 18:35:28.921 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                       Starting execution of delete created employee configuration method                                       
+                                             'OrangeHRMPages.Leave.LeaveTest.deleteCreatedEmployee'                                             
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2026-12-02 18:35:28.923 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                             Starting execution of quit browser configuration method                                             
+                                                  'OrangeHRMPages.Leave.LeaveTest.quitBrowser'                                                  
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2026-12-02 18:35:28.941 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                           Starting execution of engine teardown configuration method                                           
+                                        'com.shaft.listeners.internal.ConfigurationHelper.engineTeardown'                                        
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2026-12-02 18:35:28.943 [main] ReportManager - Successfully created attachment 'SHAFT Engine Logs - Execution log'
+[INFO ] 2026-12-02 18:35:28.943 [main] ReportManager - File Action "DoesFileExist" successfully performed. With the following test data "File Path: "target/logs/log4j.log"".
+[INFO ] 2026-12-02 18:35:28.944 [main] ReportManager - File Action "GetAbsolutePath" successfully performed. With the following test data "Relative Folder Path: "target/logs/log4j.log"".

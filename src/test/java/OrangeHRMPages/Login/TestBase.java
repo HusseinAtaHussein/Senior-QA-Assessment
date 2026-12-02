@@ -11,7 +11,7 @@ import utilities.DataUtils;
  * Starts one browser per test class. alwaysRun=true is required: when a group filter such as
  * -Dgroups=smoke is used, TestNG would otherwise skip config methods that have no group.
  */
-@Listeners(listeners.TestListener.class)
+@Listeners({listeners.TestListener.class, listeners.ExecutionReport.class})
 public class TestBase {
 
     protected SHAFT.GUI.WebDriver driver;

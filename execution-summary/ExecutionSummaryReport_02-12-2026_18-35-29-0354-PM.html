@@ -28,9 +28,9 @@
                     height: 220px;
                     border-radius: 50%;
                     background-image: conic-gradient(
-                        MediumSeaGreen 0.00% 77.77778%,
-                        Tomato 77.77778% 88.888885%,
-                        Orange 88.888885%);
+                        MediumSeaGreen 0.00% 0.0%,
+                        Tomato 0.0% 0.0%,
+                        Orange 0.0%);
                 }
                 .piechart1 {
                      display: block;
@@ -256,16 +256,16 @@
     <br>
     <div class="content">
         <h2 style="clear:both; padding-top: 15px; margin-bottom: 3px">02/12/2026</h2>
-        <h5 style="clear:both; color:Grey">13:50:03 - 14:01:09 (11 min, 05 sec) </h5>
+        <h5 style="clear:both; color:Grey">18:25:17 - 18:35:29 (10 min, 11 sec) </h5>
         <br>
         <div style="border: 1px solid Grey" class="piechart"></div>
         <br>
-        <h2>77.78%</h2>
+        <h2>0.00%</h2>
         <br><br>
-        <h3><b>Total Cases</b>:&nbsp9&nbsp&nbsp[
-            <font style="color:MediumSeaGreen;"><b>Passed:</b>&nbsp7</font>&nbsp|
-            <font style="color:Tomato;"><b>Failed:</b>&nbsp1</font>&nbsp|
-            <font style="color:Orange;"><b>Skipped:</b>&nbsp1</font>&nbsp]
+        <h3><b>Total Cases</b>:&nbsp2&nbsp&nbsp[
+            <font style="color:MediumSeaGreen;"><b>Passed:</b>&nbsp0</font>&nbsp|
+            <font style="color:Tomato;"><b>Failed:</b>&nbsp0</font>&nbsp|
+            <font style="color:Orange;"><b>Skipped:</b>&nbsp2</font>&nbsp]
         </h3>
         <br>
         <hr class="rounded1">
@@ -315,11 +315,8 @@
         <th class="cell100 column6">Has issue</th>
         </tr>
         </thead>
-        <tbody id="table"><tr class="row100 body"><td class="cell100 column1">1</td><td class="cell100 column2">OrangeHRMPages.Login.LoginTest</td><td class="cell100 column3">Login page shows username, password and Login button</td><td class="cell100 column4"></td><td class="cell100 column5">&#9989; PASSED</td><td class="cell100 column6">No</td></tr><tr class="row100 body"><td class="cell100 column1">2</td><td class="cell100 column2">OrangeHRMPages.Login.LoginTest</td><td class="cell100 column3">Valid credentials land on the dashboard and show the logged-in user</td><td class="cell100 column4"></td><td class="cell100 column5">&#9989; PASSED</td><td class="cell100 column6">No</td></tr><tr class="row100 body"><td class="cell100 column1">3</td><td class="cell100 column2">OrangeHRMPages.Login.LoginTest</td><td class="cell100 column3">Invalid password is rejected and the user stays on the login page</td><td class="cell100 column4"></td><td class="cell100 column5">&#9989; PASSED</td><td class="cell100 column6">No</td></tr><tr class="row100 body"><td class="cell100 column1">4</td><td class="cell100 column2">OrangeHRMPages.PIM.EmployeeTest</td><td class="cell100 column3">Search an existing employee by name and validate the results</td><td class="cell100 column4"></td><td class="cell100 column5">&#9989; PASSED</td><td class="cell100 column6">No</td></tr><tr class="row100 body"><td class="cell100 column1">5</td><td class="cell100 column2">OrangeHRMPages.PIM.EmployeeTest</td><td class="cell100 column3">Create an employee with generated data and verify the success message and Employee Id</td><td class="cell100 column4"></td><td class="cell100 column5">&#9989; PASSED</td><td class="cell100 column6">No</td></tr><tr class="row100 body"><td class="cell100 column1">6</td><td class="cell100 column2">OrangeHRMPages.PIM.EmployeeTest</td><td class="cell100 column3">The new employee is persisted: found in the list and the opened record shows the same data</td><td class="cell100 column4"></td><td class="cell100 column5">&#9989; PASSED</td><td class="cell100 column6">No</td></tr><tr class="row100 body"><td class="cell100 column1">7</td><td class="cell100 column2">OrangeHRMPages.PIM.EmployeeTest</td><td class="cell100 column3">Edit the employee and verify the change after save, refresh and navigating away</td><td class="cell100 column4"></td><td class="cell100 column5">&#9989; PASSED</td><td class="cell100 column6">No</td></tr><tr class="row100 body"><td class="cell100 column1">8</td><td class="cell100 column2">OrangeHRMPages.Leave.LeaveTest</td><td class="cell100 column3">Submit a leave request for a future weekday and verify the success message</td><td class="cell100 column4">Expected condition failed: waiting for utilities.Waits$$Lambda/0x0000026d81571e20@5338244e (tried for 20 second(s) with 250 milliseconds interval)
-Build info: version: '4.13.0', revision: 'ba948ece5b*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
-Driver info: driver.version: unknown</td><td class="cell100 column5">&#10060; FAILED</td><td class="cell100 column6">No</td></tr><tr class="row100 body"><td class="cell100 column1">9</td><td class="cell100 column2">OrangeHRMPages.Leave.LeaveTest</td><td class="cell100 column3">The submitted leave can be located afterwards in the Leave List</td><td class="cell100 column4">Method OrangeHRMPages.Leave.LeaveTest.locateSubmittedLeave() on instance OrangeHRMPages.Leave.LeaveTest@5d7ff311 depends on not successfully finished methods 
-[OrangeHRMPages.Leave.LeaveTest.submitLeaveRequest() on instance OrangeHRMPages.Leave.LeaveTest@5d7ff311]</td><td class="cell100 column5">&#128679; SKIPPED</td><td class="cell100 column6">No</td></tr></tbody>
+        <tbody id="table"><tr class="row100 body"><td class="cell100 column1">1</td><td class="cell100 column2">OrangeHRMPages.Leave.LeaveTest</td><td class="cell100 column3">Submit a leave request for a future weekday and verify the success message</td><td class="cell100 column4">Cannot invoke "com.shaft.driver.SHAFT$GUI$WebDriver.browser()" because "this.driver" is null</td><td class="cell100 column5">&#128679; SKIPPED</td><td class="cell100 column6">No</td></tr><tr class="row100 body"><td class="cell100 column1">2</td><td class="cell100 column2">OrangeHRMPages.Leave.LeaveTest</td><td class="cell100 column3">The submitted leave can be located afterwards in the Leave List</td><td class="cell100 column4">Method OrangeHRMPages.Leave.LeaveTest.locateSubmittedLeave() on instance OrangeHRMPages.Leave.LeaveTest@5602e540 depends on not successfully finished methods 
+[OrangeHRMPages.Leave.LeaveTest.submitLeaveRequest() on instance OrangeHRMPages.Leave.LeaveTest@5602e540]</td><td class="cell100 column5">&#128679; SKIPPED</td><td class="cell100 column6">No</td></tr></tbody>
         </table>
         <div class="ps__rail-x" style="left: 0px; bottom: 0px;"><div class="ps__thumb-x" tabindex="0" style="left: 0px; width: 0px;"></div></div></div>
         <br>

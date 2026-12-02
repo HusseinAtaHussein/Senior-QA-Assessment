@@ -1,0 +1,7 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '1 out of 2' test cases in the current suite                                        
+                                        Test Method: 'OrangeHRMPages.Leave.LeaveTest.submitLeaveRequest'                                        
+                         Test Description: 'Submit a leave request for a future weekday and verify the success message'                         
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
